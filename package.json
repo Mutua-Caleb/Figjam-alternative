@@ -1,0 +1,14 @@
+{
+  "name": "figjam-alternative",
+  "version": "1.0.0",
+  "description": "Realtime collaborative whiteboard with PDF annotation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.18.0"
+  }
+}
